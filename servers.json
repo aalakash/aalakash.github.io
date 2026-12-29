@@ -109,6 +109,11 @@
       "name": "Lill q",
       "address": "https://anisette.lillq.me",
       "kind": 2
+    },
+    {
+      "name": "aksh",
+      "address": "https://anisette.aksh.foo/",
+      "kind": 0
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
